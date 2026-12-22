@@ -1,3 +1,5 @@
+<img src="public/favicon.svg" width="72" height="72" alt="">
+
 # Balanza
 
 **Con quién comercia México, qué vende, qué compra y por qué aduana.** Un explorador de los datos abiertos del INEGI: 239 países y territorios, 97 capítulos de productos y 25 aduanas, mes por mes.
